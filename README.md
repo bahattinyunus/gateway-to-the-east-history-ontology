@@ -1,5 +1,8 @@
 # 🌌 Gateway to the East: Doğu'nun Eşiğinde ve Tarihin Ontolojisi
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ![Gateway to the East Banner](assets/banner.png)
 
 > *"Zaman, bir nehir gibi akıp gitmez; bir derya gibi içimizde birikir. Geçmiş, arkamızda kalan bir gölge değil, her adımımızda toprağa düşen izimizdir. Doğu'nun kapısı, sadece bir mekâna değil, insanlığın kadim hakikatine açılır."*
